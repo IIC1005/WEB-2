@@ -328,10 +328,11 @@ body {
 }
 
 /* Botones */
-#button-container {
+#color-picker-container {
   display: flex;
   gap: 12px;
-  margin-top: 8px;
+  margin-top: 16px;
+  align-items: center;
 }
 
 #boton-generar-perfil {
@@ -345,6 +346,7 @@ body {
   border: none;
   border-radius: 8px;
   cursor: pointer;
+  width: 100%;
   transition:
     background-color 0.2s,
     transform 0.1s;
@@ -368,6 +370,7 @@ body {
   border: 1.5px solid #255b8b;
   border-radius: 8px;
   cursor: pointer;
+  height: min-content;
   transition:
     background-color 0.2s,
     color 0.2s;
